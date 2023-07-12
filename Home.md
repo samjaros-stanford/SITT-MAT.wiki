@@ -30,7 +30,7 @@ To generate the desired analysis and tables, you have two options:
 
 2. Alternatively, you can run the `_runner.R` file, which automates the execution of all the files (00 to 29). However, it's important to note that the _runner.R file may not be fully validated, meaning it may not have undergone thorough testing or verification.
 
-By following either of these approaches, you can produce the desired analysis and tables based on the data in the `raw_data` file. For information on this
+By following either of these approaches, you can produce the desired analysis and tables based on the data in the `raw_data` file.
 
 To access detailed instructions and documentation for each of these processes, please consult the respective pages dedicated to each topic.
 
