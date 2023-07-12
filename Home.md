@@ -10,7 +10,7 @@ The study features sixty-four addiction treatment programs which participate in 
 
 This repository contains the files required to run the analysis for the SITT-MAT clinical trial. Data cleaning steps take raw survey data from REDCap and calculate the needed outcome variables by site by month. There is also a data pipeline for calculating cost data from Qualtrics survey results.
 
-1. [Usage](#heading-1)
+1. [Usage](#usage)
 2. 
 
 ## Usage {#usage}
