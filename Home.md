@@ -1,4 +1,32 @@
-<a href="https://github.com/samjaros-stanford/SITT-MAT"> <img src="SITT-MAT_logo.jpeg" alt="SITT-MAT Project Logo" width="120" height="120"/> </a>
+<a href="https://github.com/samjaros-stanford/SITT-MAT"> <img src="SITT-MAT_logo.jpeg" alt="SITT-MAT Project Logo" width="200"/> </a>
 
 
-Overview of SITT-MAT
+# Overview of SITT-MAT
+The SITT-MAT (Stagewise Implementation To Treat - Medications for Addiction Treatment) Clinical Trial's purpose is to expand access to medications for opioid use disorder (MOUD) in specialty addiction programs in Washington State. 
+
+The study features sixty-four addiction treatment programs which participate in an adaptive implementation strategy trial that uses a stagewise implementation-to-target (stepped "care" type) approach.
+
+## Purpose of this GitHub
+
+This repository contains the files required to run the analysis for the SITT-MAT clinical trial. Data cleaning steps take raw survey data from REDCap and calculate the needed outcome variables by site by month. There is also a data pipeline for calculating cost data from Qualtrics survey results.
+
+1. [Usage](#heading-1)
+2. 
+
+## Usage 
+Within the `code/` folder, you will find various files categorized into three groups: `00 - 09`, `10 - 19`, and `20 - 29`. These files are responsible for different tasks related to data processing, analysis, and visualization.
+
+* The files in the `00 - 09` range handle the initial stage of data processing by extracting raw data from RedCap and preparing it for further analysis and visualization. The pre-processed data will be saved in the `data` folder as the final output.
+
+* Moving on, the files in the `10 - 19` range focus on performing statistical analysis on the pre-processed data.
+
+* Lastly, the files in the `20 - 29` range are responsible for generating tables and other visualizations based on the analyzed data, which are saved in the `figures` folder.
+
+To generate the desired analysis and tables, you have two options:
+
+1. Run each file sequentially, starting from `00` and going up to `29`. This approach ensures that each step is executed in the correct order.
+
+2. Alternatively, you can run the `_runner.R` file, which automates the execution of all the files (00 to 29). However, it's important to note that the _runner.R file may not be fully validated, meaning it may not have undergone thorough testing or verification.
+
+By following either of these approaches, you can produce the desired analysis and tables based on the data in the `raw_data` file. For information on this
+
