@@ -13,7 +13,7 @@ This repository contains the files required to run the analysis for the SITT-MAT
 1. [Usage](#heading-1)
 2. 
 
-## Usage 
+## Usage {#usage}
 Within the `code/` folder, you will find various files categorized into three groups: `00 - 09`, `10 - 19`, and `20 - 29`. These files are responsible for different tasks related to data processing, analysis, and visualization.
 
 * The files in the `00 - 09` range handle the initial stage of data processing by extracting raw data from RedCap and preparing it for further analysis and visualization. The pre-processed data will be saved in the `data` folder as the final output.
