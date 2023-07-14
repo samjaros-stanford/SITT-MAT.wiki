@@ -11,9 +11,10 @@ The study features sixty-four addiction treatment programs which participate in 
 This repository contains the files required to run the analysis for the SITT-MAT clinical trial. Data cleaning steps take raw survey data from REDCap and calculate the needed outcome variables by site by month. There is also a data pipeline for calculating cost data from Qualtrics survey results.
 
 1. [Usage](#usage)
-2. [Intake & Process Raw Data](https://github.com/samjaros-stanford/SITT-MAT/wiki/Intake-&-Process-Raw-Data)
-3. [Statistical Analysis](https://github.com/samjaros-stanford/SITT-MAT/wiki/Statistical-analysis)
-4. [Tables & Visualizations](https://github.com/samjaros-stanford/SITT-MAT/wiki/Tables-&-Visualizations)
+2. [Getting Started](#getting-started)
+3. [Intake & Process Raw Data](https://github.com/samjaros-stanford/SITT-MAT/wiki/Intake-&-Process-Raw-Data)
+4. [Statistical Analysis](https://github.com/samjaros-stanford/SITT-MAT/wiki/Statistical-analysis)
+5. [Tables & Visualizations](https://github.com/samjaros-stanford/SITT-MAT/wiki/Tables-&-Visualizations)
 
 ## Usage
 Within the `code/` folder, you will find various files categorized into three groups: `00 - 09`, `10 - 19`, and `20 - 29`. These files are responsible for different tasks related to data processing, analysis, and visualization.
@@ -33,4 +34,17 @@ To generate the desired analysis and tables, you have two options:
 By following either of these approaches, you can produce the desired analysis and tables based on the data in the `raw_data` file.
 
 To access detailed instructions and documentation for each of these processes, please consult the respective pages dedicated to each topic.
+
+## Getting Started
+
+clone the repository
+
+```
+git clone https://github.com/samjaros-stanford/SITT-MAT.git
+cd SITT-MAT
+```
+
+### Getting the raw data
+The first step in running the preprocessing and analysis is to obtain the raw data files from RedCap and put them in the `raw-data` folder. To do so, navigate to the [Stagewise Implementation-To-Target - Medications for Addiction Treatment (SITT-MAT):PC](https://redcap.stanford.edu/redcap_v13.6.0/index.php?pid=26137) and [Stagewise Implementation-To-Target - Medications for Addiction Treatment (SITT-MAT):SC](https://redcap.stanford.edu/redcap_v13.6.0/index.php?pid=26671) in RedCap.
+
 
