@@ -48,3 +48,16 @@ cd SITT-MAT
 The first step in running the preprocessing and analysis is to obtain the raw data files from RedCap and put them in the `raw-data` folder. To do so, navigate to the [Stagewise Implementation-To-Target - Medications for Addiction Treatment (SITT-MAT):PC](https://redcap.stanford.edu/redcap_v13.6.0/index.php?pid=26137) and [Stagewise Implementation-To-Target - Medications for Addiction Treatment (SITT-MAT):SC](https://redcap.stanford.edu/redcap_v13.6.0/index.php?pid=26671) in RedCap.
 
 
+1. Navigate to Data Exports, Reports, and Stats
+![red cap image](red_cap_images/repcap.png)
+
+2. For each report needed for scripts `00 - 05`, click on `Export Data`.
+![red cap image](red_cap_images/redcap2.png)
+
+3. Click on the top format `CSV/Miscrosoft Excel raw data` and proceed to export the data.
+![red cap image](red_cap_images/redcap3.png)
+
+4. Click on the exported csv to download.
+![red cap image](red_cap_images/redcap4.png)
+
+Move the exported files in their raw format to the `raw_data` folder in the `SIT-MATT` directory. You'll then need to change the file name accordingly to match format `[Report]_[YYYYMMDD]_[PC|SUD].csv` using the current date and the site type. For example, `CDI_20230619_PC.csv`.
