@@ -61,3 +61,12 @@ The first step in running the preprocessing and analysis is to obtain the raw da
 ![red cap image](red_cap_images/redcap4.png)
 
 Move the exported files in their raw format to the `raw_data` folder in the `SIT-MATT` directory. You'll then need to change the file name accordingly to match format `[Report]_[YYYYMMDD]_[PC|SUD].csv` using the current date and the site type. For example, `CDI_20230619_PC.csv`.
+
+# Acronyms
+
+There are many acronyms used across this repo and study. This list will attempt to fully document these abbreviations. Please notify the maintainers if any need to be added here.
+
+- **SITT-MAT** - Stagewise Implementation To Treatment - Medication for Addiction Treatment
+- **CDI** - Contextual Determinants Inventory
+- **IMAT** - Integrating Medications for Addiction Treatment
+- **RE-AIM** - Reach, Effectiveness, Adoption, Implementation, and Maintenance
