@@ -25,6 +25,8 @@ Within the `code/` folder, you will find various files categorized into three gr
 
 * Lastly, the files in the `20 - 29` range are responsible for generating tables and other visualizations based on the analyzed data, which are saved in the `figures` folder.
 
+* There may also be code files that start with a letter, like `a_example_name.R`. These files are designated as temporary. They do not need to be tracked in the repo. However, they may be pushed if they contain example or reference code. These files are set apart because they should not be regularly run as part of the SITT-MAT pipeline.
+
 To generate the desired analysis and tables, you have two options:
 
 1. Run each file sequentially, starting from `00` and going up to `29`. This approach ensures that each step is executed in the correct order.
